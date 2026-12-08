@@ -1,0 +1,47 @@
+{
+  "base_commit": "9fce41c1da0ac36b940509e3c9c84e5a4b8cd16e",
+  "evaluation_and_simulator_integrity": {
+    "protected_files": 274,
+    "all_sha256_unchanged": true,
+    "robomme_files_included": 112,
+    "external_dispatch_or_seed_wrappers_added": false
+  },
+  "model_tests": {
+    "runtime": "Python 3.10.22, PyTorch 2.4.1, CPU numerical unit tests",
+    "test_count": 4,
+    "passed": true,
+    "disabled_head_forward_bitwise_equal_to_upstream": true,
+    "disabled_head_ten_update_sampling_bitwise_equal_to_upstream": true,
+    "zero_gate_output_bitwise_equal_to_upstream": true,
+    "gate_and_branch_gradients_checked": true,
+    "image_token_selection_and_padding_checked": true,
+    "resampling_anchor_order_mismatch_rejected": true
+  },
+  "sampling_reconstruction": {
+    "used_original_dataset": true,
+    "anchors": 476857,
+    "sampled_indices": 635809,
+    "selected_anchors": 13246,
+    "extra_copies": 158952,
+    "min_extra_copies": 10,
+    "max_extra_copies": 24,
+    "arrays_byte_identical_to_frozen_source": true,
+    "anchors_sha256": "8b1535f738c56adaa841864f35d4a965edb8bc28fc063d1ed7e760d92c0e684c",
+    "indices_sha256": "9c9c53a44cd15914cf5d296714a443ab5afea124a9e2def7446eecbd993e80cc"
+  },
+  "original_policy_loading": {
+    "loaded_exported_checkpoint": true,
+    "attention_backend": "flash_attention_2",
+    "unique_parameters": 5708513800,
+    "no_perception_parameters": true,
+    "checkpoint_source_sha256": "1d126604feacc18de2fb2865013974b979a2c51953c70acd45a35c0583aa1f71"
+  },
+  "training_cli_help_passed": true,
+  "training_launcher_bash_syntax_passed": true,
+  "python_compilation_passed": true,
+  "git_diff_check_passed": true,
+  "original_loss_noise_condition_and_position_helpers_ast_unchanged": true,
+  "training_launched": false,
+  "full_benchmark_launched": false,
+  "public_upload_performed": false
+}

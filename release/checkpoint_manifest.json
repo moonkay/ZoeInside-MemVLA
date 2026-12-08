@@ -1,0 +1,70 @@
+{
+  "source_sha256": "1d126604feacc18de2fb2865013974b979a2c51953c70acd45a35c0583aa1f71",
+  "retained_tensor_count": 906,
+  "removed_tensor_count": 27,
+  "removed_keys": [
+    "action_head.perception_gate",
+    "action_head.perception_norm.0.bias",
+    "action_head.perception_norm.0.weight",
+    "action_head.perception_norm.1.bias",
+    "action_head.perception_norm.1.weight",
+    "action_head.perception_norm.2.bias",
+    "action_head.perception_norm.2.weight",
+    "action_head.perception_norm.3.bias",
+    "action_head.perception_norm.3.weight",
+    "action_head.perception_proj.bias",
+    "action_head.perception_proj.weight",
+    "action_head.perception_xattn.0.in_proj_bias",
+    "action_head.perception_xattn.0.in_proj_weight",
+    "action_head.perception_xattn.0.out_proj.bias",
+    "action_head.perception_xattn.0.out_proj.weight",
+    "action_head.perception_xattn.1.in_proj_bias",
+    "action_head.perception_xattn.1.in_proj_weight",
+    "action_head.perception_xattn.1.out_proj.bias",
+    "action_head.perception_xattn.1.out_proj.weight",
+    "action_head.perception_xattn.2.in_proj_bias",
+    "action_head.perception_xattn.2.in_proj_weight",
+    "action_head.perception_xattn.2.out_proj.bias",
+    "action_head.perception_xattn.2.out_proj.weight",
+    "action_head.perception_xattn.3.in_proj_bias",
+    "action_head.perception_xattn.3.in_proj_weight",
+    "action_head.perception_xattn.3.out_proj.bias",
+    "action_head.perception_xattn.3.out_proj.weight"
+  ],
+  "retained_values_bitwise_equal": true,
+  "serialized_tensor_numel": 6344213000,
+  "shards": [
+    {
+      "file": "model-00001-of-00004.safetensors",
+      "sha256": "53980a6f314d8780dd59bbf74ba9fdf5b869a98e9760a6a43e935eef92af3f0b",
+      "bytes": 3609915112
+    },
+    {
+      "file": "model-00002-of-00004.safetensors",
+      "sha256": "2800ceb7e89bfed7a38fd49b55170b02d71da8299317cdc800e5fc523d2a049f",
+      "bytes": 3991300472
+    },
+    {
+      "file": "model-00003-of-00004.safetensors",
+      "sha256": "46a478dd3a930e7829a8f772187a3c602961fa2b4c8ae692a9b1d04ddb98e5c7",
+      "bytes": 3968956464
+    },
+    {
+      "file": "model-00004-of-00004.safetensors",
+      "sha256": "0a5f0a5b9f6a6d7b1d4b012eb1f1a6a3e2d7ab954e71b39aed4efb1b6f358216",
+      "bytes": 1118369488
+    }
+  ],
+  "unique_inference_parameter_count": 5708513800,
+  "stored_tensor_numel_includes_tied_duplicates": true,
+  "support_files": {
+    "model.safetensors.index.json": "31712e44bc81fe3d58992f116eeba3f7dd7ddfa34fb32cd5c7252cd545d0db86",
+    "config.json": "99fefbd897613d141e08cbb5ca3790b6150a1b81a0178c7cacd324c7a1f3f4ce",
+    "stats.json": "73563430bc89cb03836ccfedc159902b0fb603564bd6fd1b553940ce8badbae5",
+    "processor_config.json": "d89ef49ce9cd37fbf510158e13c1ef063d9286411c1ec9049932dbe0487143b1",
+    "tokenizer_config.json": "94c938abfb77f093f4d914c1215b777e9d1ca91e6a06e4f7ef4b2dc142689c47",
+    "tokenizer.json": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523",
+    "chat_template.jinja": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+    "README.md": "3bd2d497f06f644659cb1d6f034c839c6bb07dff9f7ebdbb9a81aa9b7d58dbd7"
+  }
+}

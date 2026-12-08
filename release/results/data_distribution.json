@@ -1,0 +1,162 @@
+[
+  {
+    "task": "BinFill",
+    "original_anchors": 60282,
+    "sampled_indices": 92459,
+    "extra_copies": 32177,
+    "original_share": 0.12641525656538544,
+    "sampled_share": 0.1454194577302303,
+    "selected_anchors": 2568,
+    "selection_val_success": 0.78
+  },
+  {
+    "task": "ButtonUnmask",
+    "original_anchors": 26626,
+    "sampled_indices": 30696,
+    "extra_copies": 4070,
+    "original_share": 0.05583644572691603,
+    "sampled_share": 0.04827864972027763,
+    "selected_anchors": 407,
+    "selection_val_success": 1.0
+  },
+  {
+    "task": "ButtonUnmaskSwap",
+    "original_anchors": 39940,
+    "sampled_indices": 54206,
+    "extra_copies": 14266,
+    "original_share": 0.08375676565511254,
+    "sampled_share": 0.08525516310715954,
+    "selected_anchors": 1243,
+    "selection_val_success": 0.88
+  },
+  {
+    "task": "InsertPeg",
+    "original_anchors": 23866,
+    "sampled_indices": 47683,
+    "extra_copies": 23817,
+    "original_share": 0.05004854704869594,
+    "sampled_share": 0.0749957927616627,
+    "selected_anchors": 1587,
+    "selection_val_success": 0.56
+  },
+  {
+    "task": "MoveCube",
+    "original_anchors": 17331,
+    "sampled_indices": 19160,
+    "extra_copies": 1829,
+    "original_share": 0.036344228982692926,
+    "sampled_share": 0.030134836090712776,
+    "selected_anchors": 178,
+    "selection_val_success": 0.98
+  },
+  {
+    "task": "PatternLock",
+    "original_anchors": 10391,
+    "sampled_indices": 12245,
+    "extra_copies": 1854,
+    "original_share": 0.021790599697603264,
+    "sampled_share": 0.0192589283888715,
+    "selected_anchors": 167,
+    "selection_val_success": 0.9
+  },
+  {
+    "task": "PickHighlight",
+    "original_anchors": 34560,
+    "sampled_indices": 44057,
+    "extra_copies": 9497,
+    "original_share": 0.07247455736206032,
+    "sampled_share": 0.06929282221547665,
+    "selected_anchors": 852,
+    "selection_val_success": 0.9
+  },
+  {
+    "task": "PickXtimes",
+    "original_anchors": 53720,
+    "sampled_indices": 64280,
+    "extra_copies": 10560,
+    "original_share": 0.1126543177514433,
+    "sampled_share": 0.10109954404546019,
+    "selected_anchors": 1056,
+    "selection_val_success": 1.0
+  },
+  {
+    "task": "RouteStick",
+    "original_anchors": 18450,
+    "sampled_indices": 20332,
+    "extra_copies": 1882,
+    "original_share": 0.03869084442505825,
+    "sampled_share": 0.03197815696223237,
+    "selected_anchors": 184,
+    "selection_val_success": 0.98
+  },
+  {
+    "task": "StopCube",
+    "original_anchors": 31614,
+    "sampled_indices": 40107,
+    "extra_copies": 8493,
+    "original_share": 0.06629660464248192,
+    "sampled_share": 0.0630802646706794,
+    "selected_anchors": 747,
+    "selection_val_success": 0.88
+  },
+  {
+    "task": "SwingXtimes",
+    "original_anchors": 43419,
+    "sampled_indices": 50848,
+    "extra_copies": 7429,
+    "original_share": 0.09105245388030374,
+    "sampled_share": 0.07997370279439266,
+    "selected_anchors": 728,
+    "selection_val_success": 0.98
+  },
+  {
+    "task": "VideoPlaceButton",
+    "original_anchors": 20558,
+    "sampled_indices": 25463,
+    "extra_copies": 4905,
+    "original_share": 0.04311145689378577,
+    "sampled_share": 0.040048190572955084,
+    "selected_anchors": 459,
+    "selection_val_success": 0.9387755102040816
+  },
+  {
+    "task": "VideoPlaceOrder",
+    "original_anchors": 20679,
+    "sampled_indices": 27324,
+    "extra_copies": 6645,
+    "original_share": 0.04336520172714252,
+    "sampled_share": 0.04297517021621273,
+    "selected_anchors": 594,
+    "selection_val_success": 0.8958333333333334
+  },
+  {
+    "task": "VideoRepick",
+    "original_anchors": 40921,
+    "sampled_indices": 67689,
+    "extra_copies": 26768,
+    "original_share": 0.08581398616356685,
+    "sampled_share": 0.106461217126527,
+    "selected_anchors": 2034,
+    "selection_val_success": 0.72
+  },
+  {
+    "task": "VideoUnmask",
+    "original_anchors": 15068,
+    "sampled_indices": 16608,
+    "extra_copies": 1540,
+    "original_share": 0.03159857147950015,
+    "sampled_share": 0.026121052076960218,
+    "selected_anchors": 154,
+    "selection_val_success": 1.0
+  },
+  {
+    "task": "VideoUnmaskSwap",
+    "original_anchors": 19432,
+    "sampled_indices": 22652,
+    "extra_copies": 3220,
+    "original_share": 0.04075016199825105,
+    "sampled_share": 0.03562705152018924,
+    "selected_anchors": 288,
+    "selection_val_success": 0.9
+  }
+]

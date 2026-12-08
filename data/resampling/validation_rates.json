@@ -1,0 +1,18 @@
+{
+  "PickXtimes": 1.0,
+  "BinFill": 0.78,
+  "SwingXtimes": 0.98,
+  "VideoRepick": 0.72,
+  "PatternLock": 0.9,
+  "ButtonUnmaskSwap": 0.88,
+  "InsertPeg": 0.56,
+  "VideoPlaceOrder": 0.8958333333333334,
+  "PickHighlight": 0.9,
+  "StopCube": 0.88,
+  "VideoPlaceButton": 0.9387755102040817,
+  "ButtonUnmask": 1.0,
+  "RouteStick": 0.98,
+  "VideoUnmaskSwap": 0.9,
+  "MoveCube": 0.98,
+  "VideoUnmask": 1.0
+}

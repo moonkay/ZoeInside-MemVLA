@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1000" viewBox="0 0 1440 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Training-time visual attention and branch-free VLA deployment</title>
+  <desc id="desc">History video, current wrist image and task instruction enter the VLM. Sub-task features and robot state condition a shared sixteen-layer DiT. A dashed purple branch reads wrist-image hidden features after blocks four, eight, twelve and sixteen during training only. Inference calls the base DiT for ten Flow Matching updates and outputs a thirty-step action chunk.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#263647"/></marker>
+    <marker id="purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#7c3db2"/></marker>
+    <style>
+      text{font-family:Arial,Helvetica,sans-serif;fill:#152434} .heading{font-size:25px;font-weight:700} .body{font-size:20px} .small{font-size:17px} .node{stroke-width:2;rx:17} .flow{fill:none;stroke:#263647;stroke-width:3;marker-end:url(#arrow)} .train{fill:none;stroke:#7c3db2;stroke-width:3;stroke-dasharray:9 6;marker-end:url(#purple)}
+    </style>
+  </defs>
+  <rect width="1440" height="1000" fill="white"/>
+  <text x="720" y="42" text-anchor="middle" class="heading">Visual assistance during training, branch-free action generation at deployment</text>
+  <rect x="35" y="82" width="330" height="94" class="node" fill="#eaf2fc" stroke="#52739d"/>
+  <text x="200" y="119" text-anchor="middle" class="heading">Front-view history</text><text x="200" y="151" text-anchor="middle" class="body">Fixed history sampling budget</text>
+  <rect x="35" y="203" width="330" height="94" class="node" fill="#eaf2fc" stroke="#52739d"/>
+  <text x="200" y="242" text-anchor="middle" class="heading">Current wrist image</text><text x="200" y="273" text-anchor="middle" class="body">Original VLM input</text>
+  <rect x="35" y="324" width="330" height="94" class="node" fill="#eaf2fc" stroke="#52739d"/>
+  <text x="200" y="362" text-anchor="middle" class="heading">Task instruction</text><text x="200" y="393" text-anchor="middle" class="body">Overall goal and prompt</text>
+  <path d="M365 129H407V250H464" class="flow"/><path d="M365 250H464" class="flow"/><path d="M365 371H407V250H464" class="flow"/>
+  <rect x="465" y="155" width="550" height="190" class="node" fill="#e7f3e5" stroke="#4a7c48"/>
+  <text x="740" y="207" text-anchor="middle" style="font-size:39px;font-weight:700">VLM</text>
+  <text x="740" y="249" text-anchor="middle" class="body">Visual encoder and multimodal language backbone</text>
+  <text x="740" y="282" text-anchor="middle" class="body">History, scene and instruction understanding</text>
+  <text x="740" y="315" text-anchor="middle" class="small">Original wrist-image input is retained at inference</text>
+  <rect x="455" y="390" width="350" height="92" class="node" fill="#edf0fb" stroke="#697eae"/>
+  <text x="630" y="426" text-anchor="middle" class="heading">Sub-task condition</text><text x="630" y="459" text-anchor="middle" class="small">Contextual features + token embeddings</text>
+  <path d="M630 345V389" class="flow"/>
+  <rect x="1050" y="190" width="350" height="116" class="node" fill="#f0eafa" stroke="#7c3db2"/>
+  <text x="1225" y="228" text-anchor="middle" class="heading">Wrist-token features</text><text x="1225" y="259" text-anchor="middle" class="body">From VLM hidden states</text><text x="1225" y="287" text-anchor="middle" class="small">Reuse existing visual computation</text>
+  <path d="M1015 249H1048" class="train"/>
+  <rect x="1035" y="387" width="370" height="350" rx="20" fill="#faf5ff" stroke="#7c3db2" stroke-width="2.5" stroke-dasharray="10 7"/>
+  <text x="1220" y="428" text-anchor="middle" class="heading">Perception Attention</text>
+  <text x="1220" y="460" text-anchor="middle" class="body" style="fill:#7c3db2;font-weight:700">Training only</text>
+  <rect x="1060" y="488" width="320" height="86" class="node" fill="#eee1fa" stroke="#7c3db2"/>
+  <text x="1220" y="522" text-anchor="middle" class="body">Projected wrist features as K / V</text><text x="1220" y="552" text-anchor="middle" class="small">Current DiT sequence as Q</text>
+  <text x="1220" y="613" text-anchor="middle" class="body">After blocks 4, 8, 12 and 16</text>
+  <text x="1220" y="649" text-anchor="middle" class="body">Gate + residual fusion</text>
+  <text x="1220" y="696" text-anchor="middle" class="small" style="fill:#7c3db2">This branch alone is removed at inference</text>
+  <path d="M1225 306V386" class="train"/>
+  <rect x="435" y="522" width="555" height="277" rx="20" fill="#fff3e5" stroke="#be7c39" stroke-width="2"/>
+  <text x="712" y="566" text-anchor="middle" class="heading">Shared 16-layer DiT action head</text>
+  <rect x="475" y="595" width="475" height="85" class="node" fill="#fffdf9" stroke="#be7c39"/>
+  <text x="712" y="629" text-anchor="middle" class="body">Condition tokens + state token + 30 action tokens</text><text x="712" y="660" text-anchor="middle" class="small">Self-attention, MLP, time-conditioned modulation</text>
+  <text x="712" y="718" text-anchor="middle" class="body">Predict velocity field: [B, 30, 8]</text>
+  <text x="712" y="756" text-anchor="middle" class="body">Inference: update candidate and call this head 10 times</text>
+  <path d="M630 482V521" class="flow"/>
+  <path d="M1060 531H1014V623H951" class="train"/>
+  <path d="M1035 650H991" class="train"/>
+  <rect x="35" y="530" width="330" height="93" class="node" fill="#eaf2fc" stroke="#52739d"/>
+  <text x="200" y="568" text-anchor="middle" class="heading">Robot state</text><text x="200" y="599" text-anchor="middle" class="body">Current 8-D proprioception</text>
+  <path d="M365 577H434" class="flow"/>
+  <rect x="35" y="658" width="330" height="113" class="node" fill="#eaf2fc" stroke="#52739d"/>
+  <text x="200" y="695" text-anchor="middle" class="heading">Action candidate and time</text><text x="200" y="727" text-anchor="middle" class="body">Noise sampled once at inference</text><text x="200" y="755" text-anchor="middle" class="small">Integration time: 1 to 0</text>
+  <path d="M365 715H434" class="flow"/>
+  <path d="M712 799V840" class="flow"/>
+  <rect x="460" y="842" width="505" height="94" class="node" fill="#e7f3e5" stroke="#4a7c48"/>
+  <text x="712" y="881" text-anchor="middle" class="heading">Future 30-step action chunk</text><text x="712" y="914" text-anchor="middle" class="body">Unnormalize and execute a prefix</text>
+  <text x="40" y="975" class="small">Solid: base path. Purple dashed: train-only visual branch. Ten updates are inference-time integration, not robot steps.</text>
+</svg>

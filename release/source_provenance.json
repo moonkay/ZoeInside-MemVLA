@@ -1,0 +1,20 @@
+{
+  "upstream": "https://github.com/OpenBMB/SimpleMemVLA",
+  "base_commit": "9fce41c1da0ac36b940509e3c9c84e5a4b8cd16e",
+  "branch": "publication/perception-resampling",
+  "evaluation_policy": "Upstream tracked evaluation and simulator files are byte-for-byte protected; no external scheduler or seed wrapper is ported",
+  "model_files_changed": [
+    "simplememvla/model/configuration_simplememvla.py",
+    "simplememvla/model/dit_action_head.py",
+    "simplememvla/model/modeling_simplememvla.py"
+  ],
+  "new_training_entry": "train_perception.py",
+  "training_checkpoint_sha256": "1d126604feacc18de2fb2865013974b979a2c51953c70acd45a35c0583aa1f71",
+  "sampling_sha256": {
+    "anchors.npy": "8b1535f738c56adaa841864f35d4a965edb8bc28fc063d1ed7e760d92c0e684c",
+    "indices.npy": "9c9c53a44cd15914cf5d296714a443ab5afea124a9e2def7446eecbd993e80cc"
+  },
+  "weights_in_source_repo": false,
+  "training_launched": false,
+  "full_benchmark_launched": false
+}

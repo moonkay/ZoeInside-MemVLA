@@ -1,0 +1,1655 @@
+{
+  "0": {
+    "tasks": {
+      "PickHighlight": {
+        "success_rate": 0.94,
+        "n": 50,
+        "oom": false
+      },
+      "PickXtimes": {
+        "success_rate": 1.0,
+        "n": 50,
+        "oom": false
+      },
+      "VideoRepick": {
+        "success_rate": 0.72,
+        "n": 50,
+        "oom": false
+      },
+      "VideoUnmaskSwap": {
+        "success_rate": 0.92,
+        "n": 50,
+        "oom": false
+      },
+      "InsertPeg": {
+        "success_rate": 0.52,
+        "n": 50,
+        "oom": false
+      },
+      "SwingXtimes": {
+        "success_rate": 0.96,
+        "n": 50,
+        "oom": false
+      },
+      "PatternLock": {
+        "success_rate": 1.0,
+        "n": 50,
+        "oom": false
+      },
+      "VideoPlaceOrder": {
+        "success_rate": 0.9,
+        "n": 50,
+        "oom": false
+      },
+      "BinFill": {
+        "success_rate": 0.74,
+        "n": 50,
+        "oom": false
+      },
+      "StopCube": {
+        "success_rate": 0.9,
+        "n": 50,
+        "oom": false
+      },
+      "RouteStick": {
+        "success_rate": 0.98,
+        "n": 50,
+        "oom": false
+      },
+      "ButtonUnmaskSwap": {
+        "success_rate": 0.92,
+        "n": 50,
+        "oom": false
+      },
+      "VideoPlaceButton": {
+        "success_rate": 0.84,
+        "n": 50,
+        "oom": false
+      },
+      "VideoUnmask": {
+        "success_rate": 1.0,
+        "n": 50,
+        "oom": false
+      },
+      "ButtonUnmask": {
+        "success_rate": 0.98,
+        "n": 50,
+        "oom": false
+      },
+      "MoveCube": {
+        "success_rate": 0.94,
+        "n": 50,
+        "oom": false
+      }
+    },
+    "macro_avg": 0.89125,
+    "n_excluded_na": 0,
+    "scheduling": "cross_checkpoint_tasks"
+  },
+  "1": {
+    "tasks": {
+      "PickHighlight": {
+        "success_rate": 0.9,
+        "n": 50,
+        "oom": false
+      },
+      "PickXtimes": {
+        "success_rate": 1.0,
+        "n": 50,
+        "oom": false
+      },
+      "VideoRepick": {
+        "success_rate": 0.66,
+        "n": 50,
+        "oom": false
+      },
+      "VideoUnmaskSwap": {
+        "success_rate": 0.92,
+        "n": 50,
+        "oom": false
+      },
+      "InsertPeg": {
+        "success_rate": 0.54,
+        "n": 50,
+        "oom": false
+      },
+      "SwingXtimes": {
+        "success_rate": 0.98,
+        "n": 50,
+        "oom": false
+      },
+      "PatternLock": {
+        "success_rate": 0.98,
+        "n": 50,
+        "oom": false
+      },
+      "VideoPlaceOrder": {
+        "success_rate": 0.88,
+        "n": 50,
+        "oom": false
+      },
+      "BinFill": {
+        "success_rate": 0.8,
+        "n": 50,
+        "oom": false
+      },
+      "StopCube": {
+        "success_rate": 0.92,
+        "n": 50,
+        "oom": false
+      },
+      "RouteStick": {
+        "success_rate": 0.98,
+        "n": 50,
+        "oom": false
+      },
+      "ButtonUnmaskSwap": {
+        "success_rate": 0.92,
+        "n": 50,
+        "oom": false
+      },
+      "VideoUnmask": {
+        "success_rate": 1.0,
+        "n": 50,
+        "oom": false
+      },
+      "VideoPlaceButton": {
+        "success_rate": 0.84,
+        "n": 50,
+        "oom": false
+      },
+      "ButtonUnmask": {
+        "success_rate": 0.96,
+        "n": 50,
+        "oom": false
+      },
+      "MoveCube": {
+        "success_rate": 0.98,
+        "n": 50,
+        "oom": false
+      }
+    },
+    "macro_avg": 0.8912500000000001,
+    "n_excluded_na": 0,
+    "scheduling": "cross_checkpoint_tasks"
+  },
+  "2": {
+    "tasks": {
+      "PickHighlight": {
+        "success_rate": 0.92,
+        "n": 50,
+        "oom": false
+      },
+      "PickXtimes": {
+        "success_rate": 0.98,
+        "n": 50,
+        "oom": false
+      },
+      "VideoRepick": {
+        "success_rate": 0.7,
+        "n": 50,
+        "oom": false
+      },
+      "VideoUnmaskSwap": {
+        "success_rate": 0.9,
+        "n": 50,
+        "oom": false
+      },
+      "InsertPeg": {
+        "success_rate": 0.56,
+        "n": 50,
+        "oom": false
+      },
+      "SwingXtimes": {
+        "success_rate": 1.0,
+        "n": 50,
+        "oom": false
+      },
+      "PatternLock": {
+        "success_rate": 0.98,
+        "n": 50,
+        "oom": false
+      },
+      "VideoPlaceOrder": {
+        "success_rate": 0.88,
+        "n": 50,
+        "oom": false
+      },
+      "BinFill": {
+        "success_rate": 0.72,
+        "n": 50,
+        "oom": false
+      },
+      "StopCube": {
+        "success_rate": 0.9,
+        "n": 50,
+        "oom": false
+      },
+      "RouteStick": {
+        "success_rate": 0.98,
+        "n": 50,
+        "oom": false
+      },
+      "ButtonUnmaskSwap": {
+        "success_rate": 0.9,
+        "n": 50,
+        "oom": false
+      },
+      "ButtonUnmask": {
+        "success_rate": 0.98,
+        "n": 50,
+        "oom": false
+      },
+      "VideoPlaceButton": {
+        "success_rate": 0.84,
+        "n": 50,
+        "oom": false
+      },
+      "VideoUnmask": {
+        "success_rate": 1.0,
+        "n": 50,
+        "oom": false
+      },
+      "MoveCube": {
+        "success_rate": 0.96,
+        "n": 50,
+        "oom": false
+      }
+    },
+    "macro_avg": 0.8875,
+    "n_excluded_na": 0,
+    "scheduling": "cross_checkpoint_tasks"
+  },
+  "7": {
+    "tasks": {
+      "VideoUnmaskSwap": {
+        "success_rate": 0.9,
+        "n": 50,
+        "oom": false
+      },
+      "SwingXtimes": {
+        "success_rate": 0.98,
+        "n": 50,
+        "oom": false
+      },
+      "PatternLock": {
+        "success_rate": 1.0,
+        "n": 50,
+        "oom": false
+      },
+      "VideoPlaceOrder": {
+        "success_rate": 0.9,
+        "n": 50,
+        "oom": false
+      },
+      "PickHighlight": {
+        "success_rate": 0.92,
+        "n": 50,
+        "oom": false
+      },
+      "PickXtimes": {
+        "success_rate": 1.0,
+        "n": 50,
+        "oom": false
+      },
+      "BinFill": {
+        "success_rate": 0.66,
+        "n": 50,
+        "oom": false
+      },
+      "VideoRepick": {
+        "success_rate": 0.72,
+        "n": 50,
+        "oom": false
+      },
+      "StopCube": {
+        "success_rate": 0.94,
+        "n": 50,
+        "oom": false
+      },
+      "RouteStick": {
+        "success_rate": 0.98,
+        "n": 50,
+        "oom": false
+      },
+      "VideoUnmask": {
+        "success_rate": 1.0,
+        "n": 50,
+        "oom": false
+      },
+      "VideoPlaceButton": {
+        "success_rate": 0.84,
+        "n": 50,
+        "oom": false
+      },
+      "ButtonUnmask": {
+        "success_rate": 0.98,
+        "n": 50,
+        "oom": false
+      },
+      "ButtonUnmaskSwap": {
+        "success_rate": 0.9,
+        "n": 50,
+        "oom": false
+      },
+      "MoveCube": {
+        "success_rate": 0.96,
+        "n": 50,
+        "oom": false
+      },
+      "InsertPeg": {
+        "success_rate": 0.46,
+        "n": 50,
+        "oom": false
+      }
+    },
+    "macro_avg": 0.88375,
+    "n_excluded_na": 0,
+    "scheduling": "cross_checkpoint_tasks"
+  },
+  "12": {
+    "tasks": {
+      "PickHighlight": {
+        "success_rate": 0.9,
+        "n": 50,
+        "oom": false
+      },
+      "PickXtimes": {
+        "success_rate": 1.0,
+        "n": 50,
+        "oom": false
+      },
+      "VideoRepick": {
+        "success_rate": 0.66,
+        "n": 50,
+        "oom": false
+      },
+      "VideoUnmaskSwap": {
+        "success_rate": 0.9,
+        "n": 50,
+        "oom": false
+      },
+      "InsertPeg": {
+        "success_rate": 0.54,
+        "n": 50,
+        "oom": false
+      },
+      "SwingXtimes": {
+        "success_rate": 0.98,
+        "n": 50,
+        "oom": false
+      },
+      "VideoPlaceOrder": {
+        "success_rate": 0.86,
+        "n": 50,
+        "oom": false
+      },
+      "PatternLock": {
+        "success_rate": 0.96,
+        "n": 50,
+        "oom": false
+      },
+      "BinFill": {
+        "success_rate": 0.78,
+        "n": 50,
+        "oom": false
+      },
+      "StopCube": {
+        "success_rate": 0.92,
+        "n": 50,
+        "oom": false
+      },
+      "RouteStick": {
+        "success_rate": 0.98,
+        "n": 50,
+        "oom": false
+      },
+      "ButtonUnmaskSwap": {
+        "success_rate": 0.92,
+        "n": 50,
+        "oom": false
+      },
+      "VideoPlaceButton": {
+        "success_rate": 0.84,
+        "n": 50,
+        "oom": false
+      },
+      "VideoUnmask": {
+        "success_rate": 1.0,
+        "n": 50,
+        "oom": false
+      },
+      "ButtonUnmask": {
+        "success_rate": 0.96,
+        "n": 50,
+        "oom": false
+      },
+      "MoveCube": {
+        "success_rate": 0.94,
+        "n": 50,
+        "oom": false
+      }
+    },
+    "macro_avg": 0.8837500000000001,
+    "n_excluded_na": 0,
+    "scheduling": "cross_checkpoint_tasks"
+  },
+  "42": {
+    "tasks": {
+      "PickHighlight": {
+        "success_rate": 0.88,
+        "n": 50,
+        "oom": false
+      },
+      "PickXtimes": {
+        "success_rate": 1.0,
+        "n": 50,
+        "oom": false
+      },
+      "VideoRepick": {
+        "success_rate": 0.72,
+        "n": 50,
+        "oom": false
+      },
+      "VideoUnmaskSwap": {
+        "success_rate": 0.88,
+        "n": 50,
+        "oom": false
+      },
+      "InsertPeg": {
+        "success_rate": 0.56,
+        "n": 50,
+        "oom": false
+      },
+      "PatternLock": {
+        "success_rate": 0.98,
+        "n": 50,
+        "oom": false
+      },
+      "VideoPlaceOrder": {
+        "success_rate": 0.9,
+        "n": 50,
+        "oom": false
+      },
+      "SwingXtimes": {
+        "success_rate": 0.98,
+        "n": 50,
+        "oom": false
+      },
+      "BinFill": {
+        "success_rate": 0.74,
+        "n": 50,
+        "oom": false
+      },
+      "StopCube": {
+        "success_rate": 0.92,
+        "n": 50,
+        "oom": false
+      },
+      "RouteStick": {
+        "success_rate": 0.98,
+        "n": 50,
+        "oom": false
+      },
+      "ButtonUnmaskSwap": {
+        "success_rate": 0.9,
+        "n": 50,
+        "oom": false
+      },
+      "VideoPlaceButton": {
+        "success_rate": 0.84,
+        "n": 50,
+        "oom": false
+      },
+      "ButtonUnmask": {
+        "success_rate": 0.98,
+        "n": 50,
+        "oom": false
+      },
+      "VideoUnmask": {
+        "success_rate": 1.0,
+        "n": 50,
+        "oom": false
+      },
+      "MoveCube": {
+        "success_rate": 0.96,
+        "n": 50,
+        "oom": false
+      }
+    },
+    "macro_avg": 0.8887500000000002,
+    "n_excluded_na": 0,
+    "scheduling": "cross_checkpoint_tasks"
+  },
+  "100": {
+    "tasks": {
+      "PickHighlight": {
+        "success_rate": 0.94,
+        "n": 50,
+        "oom": false
+      },
+      "PickXtimes": {
+        "success_rate": 1.0,
+        "n": 50,
+        "oom": false
+      },
+      "VideoRepick": {
+        "success_rate": 0.7,
+        "n": 50,
+        "oom": false
+      },
+      "VideoUnmaskSwap": {
+        "success_rate": 0.92,
+        "n": 50,
+        "oom": false
+      },
+      "InsertPeg": {
+        "success_rate": 0.54,
+        "n": 50,
+        "oom": false
+      },
+      "SwingXtimes": {
+        "success_rate": 0.96,
+        "n": 50,
+        "oom": false
+      },
+      "VideoPlaceOrder": {
+        "success_rate": 0.9,
+        "n": 50,
+        "oom": false
+      },
+      "PatternLock": {
+        "success_rate": 0.98,
+        "n": 50,
+        "oom": false
+      },
+      "BinFill": {
+        "success_rate": 0.74,
+        "n": 50,
+        "oom": false
+      },
+      "StopCube": {
+        "success_rate": 0.88,
+        "n": 50,
+        "oom": false
+      },
+      "RouteStick": {
+        "success_rate": 0.98,
+        "n": 50,
+        "oom": false
+      },
+      "ButtonUnmaskSwap": {
+        "success_rate": 0.92,
+        "n": 50,
+        "oom": false
+      },
+      "VideoPlaceButton": {
+        "success_rate": 0.84,
+        "n": 50,
+        "oom": false
+      },
+      "VideoUnmask": {
+        "success_rate": 1.0,
+        "n": 50,
+        "oom": false
+      },
+      "ButtonUnmask": {
+        "success_rate": 0.98,
+        "n": 50,
+        "oom": false
+      },
+      "MoveCube": {
+        "success_rate": 0.94,
+        "n": 50,
+        "oom": false
+      }
+    },
+    "macro_avg": 0.88875,
+    "n_excluded_na": 0,
+    "scheduling": "cross_checkpoint_tasks"
+  },
+  "101": {
+    "tasks": {
+      "PickHighlight": {
+        "success_rate": 0.88,
+        "n": 50,
+        "oom": false
+      },
+      "PickXtimes": {
+        "success_rate": 1.0,
+        "n": 50,
+        "oom": false
+      },
+      "VideoRepick": {
+        "success_rate": 0.7,
+        "n": 50,
+        "oom": false
+      },
+      "VideoUnmaskSwap": {
+        "success_rate": 0.92,
+        "n": 50,
+        "oom": false
+      },
+      "InsertPeg": {
+        "success_rate": 0.46,
+        "n": 50,
+        "oom": false
+      },
+      "SwingXtimes": {
+        "success_rate": 0.98,
+        "n": 50,
+        "oom": false
+      },
+      "VideoPlaceOrder": {
+        "success_rate": 0.9,
+        "n": 50,
+        "oom": false
+      },
+      "BinFill": {
+        "success_rate": 0.74,
+        "n": 50,
+        "oom": false
+      },
+      "PatternLock": {
+        "success_rate": 0.98,
+        "n": 50,
+        "oom": false
+      },
+      "StopCube": {
+        "success_rate": 0.88,
+        "n": 50,
+        "oom": false
+      },
+      "RouteStick": {
+        "success_rate": 0.98,
+        "n": 50,
+        "oom": false
+      },
+      "ButtonUnmaskSwap": {
+        "success_rate": 0.94,
+        "n": 50,
+        "oom": false
+      },
+      "VideoPlaceButton": {
+        "success_rate": 0.84,
+        "n": 50,
+        "oom": false
+      },
+      "ButtonUnmask": {
+        "success_rate": 0.98,
+        "n": 50,
+        "oom": false
+      },
+      "VideoUnmask": {
+        "success_rate": 1.0,
+        "n": 50,
+        "oom": false
+      },
+      "MoveCube": {
+        "success_rate": 0.96,
+        "n": 50,
+        "oom": false
+      }
+    },
+    "macro_avg": 0.88375,
+    "n_excluded_na": 0,
+    "scheduling": "cross_checkpoint_tasks"
+  },
+  "102": {
+    "tasks": {
+      "PickHighlight": {
+        "success_rate": 0.86,
+        "n": 50,
+        "oom": false
+      },
+      "PickXtimes": {
+        "success_rate": 1.0,
+        "n": 50,
+        "oom": false
+      },
+      "VideoRepick": {
+        "success_rate": 0.72,
+        "n": 50,
+        "oom": false
+      },
+      "VideoUnmaskSwap": {
+        "success_rate": 0.92,
+        "n": 50,
+        "oom": false
+      },
+      "InsertPeg": {
+        "success_rate": 0.46,
+        "n": 50,
+        "oom": false
+      },
+      "SwingXtimes": {
+        "success_rate": 0.98,
+        "n": 50,
+        "oom": false
+      },
+      "VideoPlaceOrder": {
+        "success_rate": 0.88,
+        "n": 50,
+        "oom": false
+      },
+      "BinFill": {
+        "success_rate": 0.7,
+        "n": 50,
+        "oom": false
+      },
+      "PatternLock": {
+        "success_rate": 1.0,
+        "n": 50,
+        "oom": false
+      },
+      "StopCube": {
+        "success_rate": 0.92,
+        "n": 50,
+        "oom": false
+      },
+      "RouteStick": {
+        "success_rate": 0.98,
+        "n": 50,
+        "oom": false
+      },
+      "ButtonUnmaskSwap": {
+        "success_rate": 0.9,
+        "n": 50,
+        "oom": false
+      },
+      "VideoPlaceButton": {
+        "success_rate": 0.84,
+        "n": 50,
+        "oom": false
+      },
+      "VideoUnmask": {
+        "success_rate": 1.0,
+        "n": 50,
+        "oom": false
+      },
+      "ButtonUnmask": {
+        "success_rate": 0.96,
+        "n": 50,
+        "oom": false
+      },
+      "MoveCube": {
+        "success_rate": 0.94,
+        "n": 50,
+        "oom": false
+      }
+    },
+    "macro_avg": 0.87875,
+    "n_excluded_na": 0,
+    "scheduling": "cross_checkpoint_tasks"
+  },
+  "103": {
+    "tasks": {
+      "PickHighlight": {
+        "success_rate": 0.88,
+        "n": 50,
+        "oom": false
+      },
+      "PickXtimes": {
+        "success_rate": 0.98,
+        "n": 50,
+        "oom": false
+      },
+      "VideoRepick": {
+        "success_rate": 0.72,
+        "n": 50,
+        "oom": false
+      },
+      "VideoUnmaskSwap": {
+        "success_rate": 0.9,
+        "n": 50,
+        "oom": false
+      },
+      "InsertPeg": {
+        "success_rate": 0.5,
+        "n": 50,
+        "oom": false
+      },
+      "SwingXtimes": {
+        "success_rate": 0.98,
+        "n": 50,
+        "oom": false
+      },
+      "VideoPlaceOrder": {
+        "success_rate": 0.86,
+        "n": 50,
+        "oom": false
+      },
+      "BinFill": {
+        "success_rate": 0.76,
+        "n": 50,
+        "oom": false
+      },
+      "PatternLock": {
+        "success_rate": 0.94,
+        "n": 50,
+        "oom": false
+      },
+      "StopCube": {
+        "success_rate": 0.9,
+        "n": 50,
+        "oom": false
+      },
+      "RouteStick": {
+        "success_rate": 0.98,
+        "n": 50,
+        "oom": false
+      },
+      "ButtonUnmaskSwap": {
+        "success_rate": 0.92,
+        "n": 50,
+        "oom": false
+      },
+      "VideoPlaceButton": {
+        "success_rate": 0.84,
+        "n": 50,
+        "oom": false
+      },
+      "ButtonUnmask": {
+        "success_rate": 0.96,
+        "n": 50,
+        "oom": false
+      },
+      "VideoUnmask": {
+        "success_rate": 1.0,
+        "n": 50,
+        "oom": false
+      },
+      "MoveCube": {
+        "success_rate": 0.94,
+        "n": 50,
+        "oom": false
+      }
+    },
+    "macro_avg": 0.87875,
+    "n_excluded_na": 0,
+    "scheduling": "cross_checkpoint_tasks"
+  },
+  "104": {
+    "tasks": {
+      "PickHighlight": {
+        "success_rate": 0.92,
+        "n": 50,
+        "oom": false
+      },
+      "PickXtimes": {
+        "success_rate": 1.0,
+        "n": 50,
+        "oom": false
+      },
+      "VideoRepick": {
+        "success_rate": 0.7,
+        "n": 50,
+        "oom": false
+      },
+      "VideoUnmaskSwap": {
+        "success_rate": 0.9,
+        "n": 50,
+        "oom": false
+      },
+      "InsertPeg": {
+        "success_rate": 0.54,
+        "n": 50,
+        "oom": false
+      },
+      "SwingXtimes": {
+        "success_rate": 1.0,
+        "n": 50,
+        "oom": false
+      },
+      "PatternLock": {
+        "success_rate": 1.0,
+        "n": 50,
+        "oom": false
+      },
+      "VideoPlaceOrder": {
+        "success_rate": 0.9,
+        "n": 50,
+        "oom": false
+      },
+      "BinFill": {
+        "success_rate": 0.78,
+        "n": 50,
+        "oom": false
+      },
+      "StopCube": {
+        "success_rate": 0.9,
+        "n": 50,
+        "oom": false
+      },
+      "RouteStick": {
+        "success_rate": 0.98,
+        "n": 50,
+        "oom": false
+      },
+      "ButtonUnmaskSwap": {
+        "success_rate": 0.9,
+        "n": 50,
+        "oom": false
+      },
+      "VideoPlaceButton": {
+        "success_rate": 0.84,
+        "n": 50,
+        "oom": false
+      },
+      "VideoUnmask": {
+        "success_rate": 1.0,
+        "n": 50,
+        "oom": false
+      },
+      "ButtonUnmask": {
+        "success_rate": 0.96,
+        "n": 50,
+        "oom": false
+      },
+      "MoveCube": {
+        "success_rate": 0.96,
+        "n": 50,
+        "oom": false
+      }
+    },
+    "macro_avg": 0.8925000000000001,
+    "n_excluded_na": 0,
+    "scheduling": "cross_checkpoint_tasks"
+  },
+  "105": {
+    "tasks": {
+      "PickHighlight": {
+        "success_rate": 0.92,
+        "n": 50,
+        "oom": false
+      },
+      "PickXtimes": {
+        "success_rate": 0.98,
+        "n": 50,
+        "oom": false
+      },
+      "VideoRepick": {
+        "success_rate": 0.68,
+        "n": 50,
+        "oom": false
+      },
+      "VideoUnmaskSwap": {
+        "success_rate": 0.9,
+        "n": 50,
+        "oom": false
+      },
+      "InsertPeg": {
+        "success_rate": 0.54,
+        "n": 50,
+        "oom": false
+      },
+      "SwingXtimes": {
+        "success_rate": 0.96,
+        "n": 50,
+        "oom": false
+      },
+      "VideoPlaceOrder": {
+        "success_rate": 0.9,
+        "n": 50,
+        "oom": false
+      },
+      "PatternLock": {
+        "success_rate": 0.94,
+        "n": 50,
+        "oom": false
+      },
+      "BinFill": {
+        "success_rate": 0.76,
+        "n": 50,
+        "oom": false
+      },
+      "StopCube": {
+        "success_rate": 0.94,
+        "n": 50,
+        "oom": false
+      },
+      "RouteStick": {
+        "success_rate": 0.98,
+        "n": 50,
+        "oom": false
+      },
+      "ButtonUnmaskSwap": {
+        "success_rate": 0.9,
+        "n": 50,
+        "oom": false
+      },
+      "VideoPlaceButton": {
+        "success_rate": 0.84,
+        "n": 50,
+        "oom": false
+      },
+      "ButtonUnmask": {
+        "success_rate": 0.96,
+        "n": 50,
+        "oom": false
+      },
+      "VideoUnmask": {
+        "success_rate": 1.0,
+        "n": 50,
+        "oom": false
+      },
+      "MoveCube": {
+        "success_rate": 0.94,
+        "n": 50,
+        "oom": false
+      }
+    },
+    "macro_avg": 0.8837499999999999,
+    "n_excluded_na": 0,
+    "scheduling": "cross_checkpoint_tasks"
+  },
+  "106": {
+    "tasks": {
+      "PickHighlight": {
+        "success_rate": 0.9,
+        "n": 50,
+        "oom": false
+      },
+      "PickXtimes": {
+        "success_rate": 1.0,
+        "n": 50,
+        "oom": false
+      },
+      "VideoRepick": {
+        "success_rate": 0.72,
+        "n": 50,
+        "oom": false
+      },
+      "VideoUnmaskSwap": {
+        "success_rate": 0.92,
+        "n": 50,
+        "oom": false
+      },
+      "InsertPeg": {
+        "success_rate": 0.5,
+        "n": 50,
+        "oom": false
+      },
+      "SwingXtimes": {
+        "success_rate": 0.98,
+        "n": 50,
+        "oom": false
+      },
+      "VideoPlaceOrder": {
+        "success_rate": 0.82,
+        "n": 50,
+        "oom": false
+      },
+      "PatternLock": {
+        "success_rate": 0.98,
+        "n": 50,
+        "oom": false
+      },
+      "BinFill": {
+        "success_rate": 0.66,
+        "n": 50,
+        "oom": false
+      },
+      "StopCube": {
+        "success_rate": 0.9,
+        "n": 50,
+        "oom": false
+      },
+      "RouteStick": {
+        "success_rate": 0.98,
+        "n": 50,
+        "oom": false
+      },
+      "ButtonUnmaskSwap": {
+        "success_rate": 0.92,
+        "n": 50,
+        "oom": false
+      },
+      "VideoPlaceButton": {
+        "success_rate": 0.84,
+        "n": 50,
+        "oom": false
+      },
+      "ButtonUnmask": {
+        "success_rate": 0.96,
+        "n": 50,
+        "oom": false
+      },
+      "VideoUnmask": {
+        "success_rate": 1.0,
+        "n": 50,
+        "oom": false
+      },
+      "MoveCube": {
+        "success_rate": 0.96,
+        "n": 50,
+        "oom": false
+      }
+    },
+    "macro_avg": 0.8775000000000002,
+    "n_excluded_na": 0,
+    "scheduling": "cross_checkpoint_tasks"
+  },
+  "107": {
+    "tasks": {
+      "PickHighlight": {
+        "success_rate": 0.9,
+        "n": 50,
+        "oom": false
+      },
+      "PickXtimes": {
+        "success_rate": 0.98,
+        "n": 50,
+        "oom": false
+      },
+      "VideoRepick": {
+        "success_rate": 0.74,
+        "n": 50,
+        "oom": false
+      },
+      "VideoUnmaskSwap": {
+        "success_rate": 0.9,
+        "n": 50,
+        "oom": false
+      },
+      "InsertPeg": {
+        "success_rate": 0.52,
+        "n": 50,
+        "oom": false
+      },
+      "SwingXtimes": {
+        "success_rate": 1.0,
+        "n": 50,
+        "oom": false
+      },
+      "VideoPlaceOrder": {
+        "success_rate": 0.88,
+        "n": 50,
+        "oom": false
+      },
+      "PatternLock": {
+        "success_rate": 0.98,
+        "n": 50,
+        "oom": false
+      },
+      "BinFill": {
+        "success_rate": 0.7,
+        "n": 50,
+        "oom": false
+      },
+      "StopCube": {
+        "success_rate": 0.92,
+        "n": 50,
+        "oom": false
+      },
+      "ButtonUnmaskSwap": {
+        "success_rate": 0.9,
+        "n": 50,
+        "oom": false
+      },
+      "RouteStick": {
+        "success_rate": 0.98,
+        "n": 50,
+        "oom": false
+      },
+      "VideoPlaceButton": {
+        "success_rate": 0.84,
+        "n": 50,
+        "oom": false
+      },
+      "ButtonUnmask": {
+        "success_rate": 0.96,
+        "n": 50,
+        "oom": false
+      },
+      "VideoUnmask": {
+        "success_rate": 1.0,
+        "n": 50,
+        "oom": false
+      },
+      "MoveCube": {
+        "success_rate": 0.94,
+        "n": 50,
+        "oom": false
+      }
+    },
+    "macro_avg": 0.8837500000000001,
+    "n_excluded_na": 0,
+    "scheduling": "cross_checkpoint_tasks"
+  },
+  "108": {
+    "tasks": {
+      "PickHighlight": {
+        "success_rate": 0.92,
+        "n": 50,
+        "oom": false
+      },
+      "PickXtimes": {
+        "success_rate": 1.0,
+        "n": 50,
+        "oom": false
+      },
+      "VideoRepick": {
+        "success_rate": 0.72,
+        "n": 50,
+        "oom": false
+      },
+      "VideoUnmaskSwap": {
+        "success_rate": 0.92,
+        "n": 50,
+        "oom": false
+      },
+      "InsertPeg": {
+        "success_rate": 0.6,
+        "n": 50,
+        "oom": false
+      },
+      "PatternLock": {
+        "success_rate": 0.96,
+        "n": 50,
+        "oom": false
+      },
+      "SwingXtimes": {
+        "success_rate": 0.98,
+        "n": 50,
+        "oom": false
+      },
+      "VideoPlaceOrder": {
+        "success_rate": 0.9,
+        "n": 50,
+        "oom": false
+      },
+      "BinFill": {
+        "success_rate": 0.72,
+        "n": 50,
+        "oom": false
+      },
+      "StopCube": {
+        "success_rate": 0.88,
+        "n": 50,
+        "oom": false
+      },
+      "RouteStick": {
+        "success_rate": 0.98,
+        "n": 50,
+        "oom": false
+      },
+      "VideoPlaceButton": {
+        "success_rate": 0.84,
+        "n": 50,
+        "oom": false
+      },
+      "ButtonUnmaskSwap": {
+        "success_rate": 0.9,
+        "n": 50,
+        "oom": false
+      },
+      "ButtonUnmask": {
+        "success_rate": 0.96,
+        "n": 50,
+        "oom": false
+      },
+      "VideoUnmask": {
+        "success_rate": 1.0,
+        "n": 50,
+        "oom": false
+      },
+      "MoveCube": {
+        "success_rate": 0.92,
+        "n": 50,
+        "oom": false
+      }
+    },
+    "macro_avg": 0.8875000000000001,
+    "n_excluded_na": 0,
+    "scheduling": "cross_checkpoint_tasks"
+  },
+  "109": {
+    "tasks": {
+      "PickHighlight": {
+        "success_rate": 0.9,
+        "n": 50,
+        "oom": false
+      },
+      "PickXtimes": {
+        "success_rate": 1.0,
+        "n": 50,
+        "oom": false
+      },
+      "VideoRepick": {
+        "success_rate": 0.68,
+        "n": 50,
+        "oom": false
+      },
+      "VideoUnmaskSwap": {
+        "success_rate": 0.9,
+        "n": 50,
+        "oom": false
+      },
+      "InsertPeg": {
+        "success_rate": 0.48,
+        "n": 50,
+        "oom": false
+      },
+      "VideoPlaceOrder": {
+        "success_rate": 0.92,
+        "n": 50,
+        "oom": false
+      },
+      "SwingXtimes": {
+        "success_rate": 0.98,
+        "n": 50,
+        "oom": false
+      },
+      "PatternLock": {
+        "success_rate": 1.0,
+        "n": 50,
+        "oom": false
+      },
+      "BinFill": {
+        "success_rate": 0.66,
+        "n": 50,
+        "oom": false
+      },
+      "StopCube": {
+        "success_rate": 0.94,
+        "n": 50,
+        "oom": false
+      },
+      "ButtonUnmaskSwap": {
+        "success_rate": 0.88,
+        "n": 50,
+        "oom": false
+      },
+      "RouteStick": {
+        "success_rate": 0.98,
+        "n": 50,
+        "oom": false
+      },
+      "VideoPlaceButton": {
+        "success_rate": 0.84,
+        "n": 50,
+        "oom": false
+      },
+      "ButtonUnmask": {
+        "success_rate": 0.96,
+        "n": 50,
+        "oom": false
+      },
+      "VideoUnmask": {
+        "success_rate": 1.0,
+        "n": 50,
+        "oom": false
+      },
+      "MoveCube": {
+        "success_rate": 0.94,
+        "n": 50,
+        "oom": false
+      }
+    },
+    "macro_avg": 0.87875,
+    "n_excluded_na": 0,
+    "scheduling": "cross_checkpoint_tasks"
+  },
+  "110": {
+    "tasks": {
+      "PickHighlight": {
+        "success_rate": 0.9,
+        "n": 50,
+        "oom": false
+      },
+      "PickXtimes": {
+        "success_rate": 1.0,
+        "n": 50,
+        "oom": false
+      },
+      "VideoRepick": {
+        "success_rate": 0.72,
+        "n": 50,
+        "oom": false
+      },
+      "VideoUnmaskSwap": {
+        "success_rate": 0.9,
+        "n": 50,
+        "oom": false
+      },
+      "InsertPeg": {
+        "success_rate": 0.48,
+        "n": 50,
+        "oom": false
+      },
+      "SwingXtimes": {
+        "success_rate": 0.98,
+        "n": 50,
+        "oom": false
+      },
+      "VideoPlaceOrder": {
+        "success_rate": 0.86,
+        "n": 50,
+        "oom": false
+      },
+      "PatternLock": {
+        "success_rate": 1.0,
+        "n": 50,
+        "oom": false
+      },
+      "BinFill": {
+        "success_rate": 0.74,
+        "n": 50,
+        "oom": false
+      },
+      "StopCube": {
+        "success_rate": 0.88,
+        "n": 50,
+        "oom": false
+      },
+      "RouteStick": {
+        "success_rate": 0.98,
+        "n": 50,
+        "oom": false
+      },
+      "ButtonUnmaskSwap": {
+        "success_rate": 0.92,
+        "n": 50,
+        "oom": false
+      },
+      "VideoPlaceButton": {
+        "success_rate": 0.84,
+        "n": 50,
+        "oom": false
+      },
+      "ButtonUnmask": {
+        "success_rate": 0.96,
+        "n": 50,
+        "oom": false
+      },
+      "VideoUnmask": {
+        "success_rate": 1.0,
+        "n": 50,
+        "oom": false
+      },
+      "MoveCube": {
+        "success_rate": 0.96,
+        "n": 50,
+        "oom": false
+      }
+    },
+    "macro_avg": 0.8825000000000001,
+    "n_excluded_na": 0,
+    "scheduling": "cross_checkpoint_tasks"
+  },
+  "111": {
+    "tasks": {
+      "PickHighlight": {
+        "success_rate": 0.84,
+        "n": 50,
+        "oom": false
+      },
+      "PickXtimes": {
+        "success_rate": 1.0,
+        "n": 50,
+        "oom": false
+      },
+      "VideoRepick": {
+        "success_rate": 0.7,
+        "n": 50,
+        "oom": false
+      },
+      "VideoUnmaskSwap": {
+        "success_rate": 0.9,
+        "n": 50,
+        "oom": false
+      },
+      "InsertPeg": {
+        "success_rate": 0.44,
+        "n": 50,
+        "oom": false
+      },
+      "VideoPlaceOrder": {
+        "success_rate": 0.88,
+        "n": 50,
+        "oom": false
+      },
+      "SwingXtimes": {
+        "success_rate": 0.98,
+        "n": 50,
+        "oom": false
+      },
+      "PatternLock": {
+        "success_rate": 0.94,
+        "n": 50,
+        "oom": false
+      },
+      "BinFill": {
+        "success_rate": 0.72,
+        "n": 50,
+        "oom": false
+      },
+      "StopCube": {
+        "success_rate": 0.9,
+        "n": 50,
+        "oom": false
+      },
+      "ButtonUnmaskSwap": {
+        "success_rate": 0.9,
+        "n": 50,
+        "oom": false
+      },
+      "RouteStick": {
+        "success_rate": 0.98,
+        "n": 50,
+        "oom": false
+      },
+      "VideoPlaceButton": {
+        "success_rate": 0.84,
+        "n": 50,
+        "oom": false
+      },
+      "ButtonUnmask": {
+        "success_rate": 0.96,
+        "n": 50,
+        "oom": false
+      },
+      "VideoUnmask": {
+        "success_rate": 1.0,
+        "n": 50,
+        "oom": false
+      },
+      "MoveCube": {
+        "success_rate": 0.96,
+        "n": 50,
+        "oom": false
+      }
+    },
+    "macro_avg": 0.8712500000000001,
+    "n_excluded_na": 0,
+    "scheduling": "cross_checkpoint_tasks"
+  },
+  "112": {
+    "tasks": {
+      "PickHighlight": {
+        "success_rate": 0.9,
+        "n": 50,
+        "oom": false
+      },
+      "PickXtimes": {
+        "success_rate": 1.0,
+        "n": 50,
+        "oom": false
+      },
+      "VideoRepick": {
+        "success_rate": 0.72,
+        "n": 50,
+        "oom": false
+      },
+      "VideoUnmaskSwap": {
+        "success_rate": 0.92,
+        "n": 50,
+        "oom": false
+      },
+      "InsertPeg": {
+        "success_rate": 0.42,
+        "n": 50,
+        "oom": false
+      },
+      "SwingXtimes": {
+        "success_rate": 0.98,
+        "n": 50,
+        "oom": false
+      },
+      "VideoPlaceOrder": {
+        "success_rate": 0.84,
+        "n": 50,
+        "oom": false
+      },
+      "BinFill": {
+        "success_rate": 0.78,
+        "n": 50,
+        "oom": false
+      },
+      "PatternLock": {
+        "success_rate": 1.0,
+        "n": 50,
+        "oom": false
+      },
+      "StopCube": {
+        "success_rate": 0.88,
+        "n": 50,
+        "oom": false
+      },
+      "RouteStick": {
+        "success_rate": 0.98,
+        "n": 50,
+        "oom": false
+      },
+      "ButtonUnmaskSwap": {
+        "success_rate": 0.92,
+        "n": 50,
+        "oom": false
+      },
+      "VideoUnmask": {
+        "success_rate": 1.0,
+        "n": 50,
+        "oom": false
+      },
+      "VideoPlaceButton": {
+        "success_rate": 0.84,
+        "n": 50,
+        "oom": false
+      },
+      "ButtonUnmask": {
+        "success_rate": 0.96,
+        "n": 50,
+        "oom": false
+      },
+      "MoveCube": {
+        "success_rate": 0.98,
+        "n": 50,
+        "oom": false
+      }
+    },
+    "macro_avg": 0.8825000000000001,
+    "n_excluded_na": 0,
+    "scheduling": "cross_checkpoint_tasks"
+  }
+}

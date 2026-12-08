@@ -28,3 +28,11 @@ evaluation_benchmark/libero_fork/
 # cloned by their install scripts.
 third_party/*
 !third_party/MIKASA-Robo
+
+# Local publication transport helpers; public receipts remain versioned
+release/huggingface_payload.b64
+release/huggingface/README.md
+release/huggingface/LICENSE
+release/huggingface/THIRD_PARTY_NOTICES.md
+release/huggingface/upload_huggingface.py
+release/modelscope/upload_modelscope.py

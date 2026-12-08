@@ -109,6 +109,8 @@ class SimpleMemVLAForActionPrediction(PreTrainedModel):
             use_proprio=config.use_proprio,
             state_dim=config.state_dim,
             state_dropout_prob=config.state_dropout_prob,
+            perception_dim=config.hidden_size if config.use_perception_attention else None,
+            perception_layers=config.perception_layers,
         )
         self._apply_backbone_freeze(config.freeze_backbone)
         for module in self.modules():
@@ -219,6 +221,21 @@ class SimpleMemVLAForActionPrediction(PreTrainedModel):
         logits = lm_head(selected).float()
         return torch.nn.functional.cross_entropy(logits, targets, reduction="mean")
 
+    def _current_perception(self, hidden_states, input_ids):
+        if not self.config.use_perception_attention:
+            return None, None
+        token_id = self.backbone.config.image_token_id
+        selections = [h[ids == token_id] for h, ids in zip(hidden_states, input_ids)]
+        if any(len(s) == 0 for s in selections):
+            raise ValueError('No current-image tokens; video tokens are intentionally excluded')
+        length = max(len(s) for s in selections)
+        tokens = hidden_states.new_zeros(len(selections), length, hidden_states.shape[-1])
+        mask = torch.zeros(len(selections), length, device=hidden_states.device, dtype=torch.bool)
+        for i, s in enumerate(selections):
+            tokens[i, :len(s)] = s
+            mask[i, :len(s)] = True
+        return tokens, mask
+
     def _gather_condition(
         self,
         hidden_states: torch.Tensor,
@@ -305,6 +322,7 @@ class SimpleMemVLAForActionPrediction(PreTrainedModel):
                 position_ids=position_ids,
                 attention_mask=attention_mask,
             )
+            perception, perception_mask = self._current_perception(hidden_states, input_ids)
             pred_velocity = self.action_head(
                 condition_hidden_states=cond_hidden,
                 condition_token_embeds=cond_token,
@@ -313,6 +331,8 @@ class SimpleMemVLAForActionPrediction(PreTrainedModel):
                 condition_position_ids=cond_pos,
                 condition_attention_mask=cond_mask,
                 state=state,
+                perception_tokens=perception,
+                perception_mask=perception_mask,
             )
             action_loss = masked_flow_matching_loss(
                 pred_velocity=pred_velocity,
@@ -359,6 +379,7 @@ class SimpleMemVLAForActionPrediction(PreTrainedModel):
             position_ids=position_ids,
             attention_mask=attention_mask,
         )
+        perception, perception_mask = self._current_perception(hidden_states, input_ids)
         return self.action_head.sample(
             cond_hidden,
             condition_position_ids=cond_pos,
@@ -367,6 +388,8 @@ class SimpleMemVLAForActionPrediction(PreTrainedModel):
             num_steps=num_steps,
             temperature=temperature,
             state=state,
+            perception_tokens=perception,
+            perception_mask=perception_mask,
         )
 
     @torch.no_grad()

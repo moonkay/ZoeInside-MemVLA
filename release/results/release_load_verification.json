@@ -1,0 +1,7 @@
+{
+  "unique_parameter_count": 5708513800,
+  "parameter_tensor_count": 905,
+  "no_perception_parameters": true,
+  "embedding_and_lm_head_tied": true,
+  "strict_compatible_load": true
+}

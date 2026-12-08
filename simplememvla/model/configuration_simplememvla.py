@@ -19,6 +19,8 @@ class SimpleMemVLAConfig(PretrainedConfig):
         dit_num_heads: int = 16,
         dit_mlp_ratio: float = 3.5,
         dit_dropout: float = 0.0,
+        use_perception_attention: bool = False,
+        perception_layers: list[int] | None = None,
         dit_rope_theta: float | None = None,
         dit_mrope_section: list[int] | tuple[int, int, int] | None = None,
         dit_partial_rotary_factor: float | None = None,
@@ -53,6 +55,10 @@ class SimpleMemVLAConfig(PretrainedConfig):
         self.dit_num_heads = dit_num_heads
         self.dit_mlp_ratio = dit_mlp_ratio
         self.dit_dropout = dit_dropout
+        self.use_perception_attention = bool(use_perception_attention)
+        self.perception_layers = list(
+            [3, 7, 11, 15] if perception_layers is None else perception_layers
+        )
         self.dit_rope_theta = dit_rope_theta
         self.dit_mrope_section = (
             list(dit_mrope_section) if dit_mrope_section is not None else None

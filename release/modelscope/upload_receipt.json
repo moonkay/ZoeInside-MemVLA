@@ -1,0 +1,107 @@
+{
+  "repo_id": "yuesun/ZoeInside-MemVLA",
+  "endpoint": "https://www.modelscope.ai",
+  "url": "https://www.modelscope.ai/models/yuesun/ZoeInside-MemVLA",
+  "files": {
+    "model-00004-of-00004.safetensors": {
+      "bytes": 1118369488,
+      "sha256": "0a5f0a5b9f6a6d7b1d4b012eb1f1a6a3e2d7ab954e71b39aed4efb1b6f358216"
+    },
+    "LICENSE": {
+      "bytes": 1066,
+      "sha256": "2efbab681a8f9946ac4499e87d8629c2f85ff2e5fbb614911d5ef4ba88921f1d"
+    },
+    "model.safetensors.index.json": {
+      "bytes": 87073,
+      "sha256": "31712e44bc81fe3d58992f116eeba3f7dd7ddfa34fb32cd5c7252cd545d0db86"
+    },
+    "processor_config.json": {
+      "bytes": 1191,
+      "sha256": "d89ef49ce9cd37fbf510158e13c1ef063d9286411c1ec9049932dbe0487143b1"
+    },
+    "export_manifest.json": {
+      "bytes": 3140,
+      "sha256": "9eeea354ea14698c9b7589fa20d2ed70058a75904a95ccb7f47eeb357a4782b5"
+    },
+    "model-00003-of-00004.safetensors": {
+      "bytes": 3968956464,
+      "sha256": "46a478dd3a930e7829a8f772187a3c602961fa2b4c8ae692a9b1d04ddb98e5c7"
+    },
+    "tokenizer_config.json": {
+      "bytes": 1189,
+      "sha256": "94c938abfb77f093f4d914c1215b777e9d1ca91e6a06e4f7ef4b2dc142689c47"
+    },
+    "THIRD_PARTY_NOTICES.md": {
+      "bytes": 930,
+      "sha256": "9838b5386b59db72a62e528b5867a41f219cfd50bdf560e3be4559f7e473a3d3"
+    },
+    "model-00001-of-00004.safetensors": {
+      "bytes": 3609915112,
+      "sha256": "53980a6f314d8780dd59bbf74ba9fdf5b869a98e9760a6a43e935eef92af3f0b"
+    },
+    "config.json": {
+      "bytes": 5869,
+      "sha256": "99fefbd897613d141e08cbb5ca3790b6150a1b81a0178c7cacd324c7a1f3f4ce"
+    },
+    "stats.json": {
+      "bytes": 17260,
+      "sha256": "73563430bc89cb03836ccfedc159902b0fb603564bd6fd1b553940ce8badbae5"
+    },
+    "chat_template.jinja": {
+      "bytes": 7756,
+      "sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715"
+    },
+    "README.md": {
+      "bytes": 4847,
+      "sha256": "18d93a8f1a307fabc71dd05ba6b2db0de23a985016fd369850ade825a408d309"
+    },
+    "model-00002-of-00004.safetensors": {
+      "bytes": 3991300472,
+      "sha256": "2800ceb7e89bfed7a38fd49b55170b02d71da8299317cdc800e5fc523d2a049f"
+    },
+    "tokenizer.json": {
+      "bytes": 19989325,
+      "sha256": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523"
+    },
+    "licenses/ActMem-LICENSE": {
+      "bytes": 1075,
+      "sha256": "437deecb9e929f10f55022afdf356393b5940d8b03a824b92a15d66a44ca425a"
+    },
+    "licenses/Apache-2.0.txt": {
+      "bytes": 11362,
+      "sha256": "16435adc107818755a95b6f58f628fead07289a3d6711f9dc54ad6b1da98e0ae"
+    }
+  },
+  "sha256_verified": [
+    "model-00004-of-00004.safetensors",
+    "LICENSE",
+    "model.safetensors.index.json",
+    "processor_config.json",
+    "export_manifest.json",
+    "model-00003-of-00004.safetensors",
+    "tokenizer_config.json",
+    "THIRD_PARTY_NOTICES.md",
+    "model-00001-of-00004.safetensors",
+    "config.json",
+    "stats.json",
+    "chat_template.jinja",
+    "README.md",
+    "model-00002-of-00004.safetensors",
+    "tokenizer.json",
+    "licenses/ActMem-LICENSE",
+    "licenses/Apache-2.0.txt"
+  ],
+  "small_file_download_checks": true,
+  "upload_result": {
+    "commit_id": "9f2309a8f144d13672d18a1a4a072872c0e38ae1"
+  },
+  "revisions": [
+    {
+      "ChineseName": "",
+      "CreatedAt": 1796702311,
+      "Revision": "master",
+      "Sha": "9f2309a8f144d13672d18a1a4a072872c0e38ae1",
+      "ShowName": ""
+    }
+  ]
+}

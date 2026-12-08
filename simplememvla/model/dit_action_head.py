@@ -279,6 +279,8 @@ class DiTActionHead(nn.Module):
         use_proprio: bool = True,
         state_dim: int = 8,
         state_dropout_prob: float = 0.0,
+        perception_dim: int | None = None,
+        perception_layers: Sequence[int] = (),
     ):
         super().__init__()
         self.use_proprio = use_proprio
@@ -314,6 +316,15 @@ class DiTActionHead(nn.Module):
         )
         self.final_layer = DiTFinalLayer(hidden_size, action_dim)
         self._init_weights()
+        self.perception_layers = list(perception_layers) if perception_dim else []
+        if len(set(self.perception_layers)) != len(self.perception_layers) or any(i < 0 or i >= depth for i in self.perception_layers):
+            raise ValueError('Invalid perception layer indices')
+        self._perception_index = {layer: j for j, layer in enumerate(self.perception_layers)}
+        if self.perception_layers:
+            self.perception_proj = nn.Linear(perception_dim, hidden_size)
+            self.perception_norm = nn.ModuleList([nn.LayerNorm(hidden_size, eps=1e-6) for _ in self.perception_layers])
+            self.perception_xattn = nn.ModuleList([nn.MultiheadAttention(hidden_size, num_heads, dropout=dropout, batch_first=True) for _ in self.perception_layers])
+            self.perception_gate = nn.Parameter(torch.zeros(len(self.perception_layers)))
 
     def _init_weights(self) -> None:
         nn.init.normal_(self.condition_type, std=0.02)
@@ -379,6 +390,8 @@ class DiTActionHead(nn.Module):
         condition_attention_mask: torch.Tensor,
         condition_token_embeds: torch.Tensor | None = None,
         state: torch.Tensor | None = None,
+        perception_tokens: torch.Tensor | None = None,
+        perception_mask: torch.Tensor | None = None,
     ) -> torch.Tensor:
         batch_size, horizon, _ = noisy_actions.shape
 
@@ -429,13 +442,23 @@ class DiTActionHead(nn.Module):
             has_state=use_state,
         )
         time_emb = self.time_embed(timesteps)
-        for block in self.blocks:
+        perception = None
+        if self.perception_layers:
+            if perception_tokens is None or perception_mask is None or not perception_mask.any(dim=1).all():
+                raise ValueError('Perception attention requires nonempty current image tokens')
+            perception = self.perception_proj(perception_tokens.to(dtype=x.dtype))
+        for index, block in enumerate(self.blocks):
             x = block(
                 x,
                 time_emb,
                 key_padding_mask=key_padding_mask,
                 position_ids=position_ids,
             )
+            slot = self._perception_index.get(index)
+            if perception is not None and slot is not None:
+                attended, _ = self.perception_xattn[slot](self.perception_norm[slot](x), perception, perception,
+                    key_padding_mask=~perception_mask.bool(), need_weights=False)
+                x = x + torch.tanh(self.perception_gate[slot]).to(x.dtype) * attended
         action_hidden = x[:, -horizon:]
         return self.final_layer(action_hidden, time_emb)
 
@@ -449,6 +472,8 @@ class DiTActionHead(nn.Module):
         temperature: float = 1.0,
         condition_token_embeds: torch.Tensor | None = None,
         state: torch.Tensor | None = None,
+        perception_tokens: torch.Tensor | None = None,
+        perception_mask: torch.Tensor | None = None,
     ) -> torch.Tensor:
         if num_steps <= 0:
             raise ValueError("num_steps must be positive")
@@ -479,6 +504,8 @@ class DiTActionHead(nn.Module):
                 condition_position_ids=condition_position_ids,
                 condition_token_embeds=condition_token_embeds,
                 state=state,
+                perception_tokens=perception_tokens,
+                perception_mask=perception_mask,
             )
             actions = actions - dt * velocity
         return actions

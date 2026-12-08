@@ -1,0 +1,11 @@
+{
+  "protected_evaluation_files_unchanged": 274,
+  "python_syntax_scan_passed": true,
+  "credential_pattern_scan_passed": true,
+  "files_over_50MB": [],
+  "numerical_tests_passed": 4,
+  "test_runtime": "Python 3.10.22 / PyTorch 2.4.1 CPU on server118; model/helper sources hash-matched to local checkout",
+  "test_reference_sha256": "26363883a047d8dea684cfb5a0197374c2d5499708ebcf0bca679d80ed2925eb",
+  "git_diff_check_passed": true,
+  "full_benchmark_rerun": false
+}

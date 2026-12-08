@@ -1,0 +1,16 @@
+{
+  "model_name": "ZoeInside-MemVLA",
+  "github_owner": "moonkay",
+  "github_profile": "https://github.com/moonkay",
+  "code_repository": "https://github.com/moonkay/ZoeInside-MemVLA",
+  "weights_repository": "https://huggingface.co/yuesun06/ZoeInside-MemVLA",
+  "code_commit": null,
+  "status": "publication_prepared",
+  "huggingface_repo": "yuesun06/ZoeInside-MemVLA",
+  "huggingface_url": "https://huggingface.co/yuesun06/ZoeInside-MemVLA",
+  "huggingface_revision": "5a16c60b4b14f356295b898a02b20a31063d8a0e",
+  "weights_status": "published",
+  "modelscope_repo": "yuesun/ZoeInside-MemVLA",
+  "modelscope_url": "https://www.modelscope.ai/models/yuesun/ZoeInside-MemVLA",
+  "modelscope_revision": "9f2309a8f144d13672d18a1a4a072872c0e38ae1"
+}

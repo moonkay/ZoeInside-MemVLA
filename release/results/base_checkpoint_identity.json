@@ -1,0 +1,8 @@
+{
+    "config_match_not_checked":  true,
+    "weights_match":  true,
+    "local_sha256":  "3d0fa9de73353cbd3e0e6c9b798b3747b7126931d42ce3a8cd510be767ffce69",
+    "repo":  "yinchenghust/simplememvla_robomme",
+    "revision":  "6bf7204311496b93f12889cad0eaf3fcbddc35e4",
+    "upstream_sha256":  "3d0fa9de73353cbd3e0e6c9b798b3747b7126931d42ce3a8cd510be767ffce69"
+}

@@ -1,0 +1,17 @@
+{
+  "selection": "three highest scores from 19 completed model seeds, post hoc",
+  "seeds": [
+    104,
+    0,
+    1
+  ],
+  "successes": [
+    714,
+    713,
+    713
+  ],
+  "trials_per_seed": 800,
+  "selected_mean_percent": 89.16666666666667,
+  "checkpoint_shared": true,
+  "perception_at_inference": false
+}
